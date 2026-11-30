@@ -1,0 +1,22 @@
+body {
+    background-color: lightblue;
+    color: drgb(0, 0, 56);
+    margin: 50px;
+}
+
+h1 {
+    color: drgb(0, 0, 56);
+}
+
+h2 {
+    color: drgb(0, 0, 56);
+}
+
+p {
+    color: drgb(0, 0, 56);
+}
+
+li {
+    color: drgb(0, 0, 56);
+    margin-bottom: 2px;
+}
