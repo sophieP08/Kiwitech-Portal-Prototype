@@ -1,22 +1,86 @@
 body {
-    background-color: lightblue;
-    color: drgb(0, 0, 56);
-    margin: 50px;
+    background-color: white;
+    color: rgb(0, 0, 65);
 }
 
 h1 {
-    color: drgb(0, 0, 56);
+    color: rgb(0, 0, 65);
 }
 
 h2 {
-    color: drgb(0, 0, 56);
+    color: rgb(0, 0, 65);
 }
 
 p {
-    color: drgb(0, 0, 56);
+    color: rgb(0, 0, 65);
 }
 
 li {
-    color: drgb(0, 0, 56);
+    color: rgb(0, 0, 65);
     margin-bottom: 2px;
+}
+
+header {
+  background: rgb(199, 219, 226);
+  text-align: center;
+  padding: 0;
+}
+
+.heading {
+    padding: 7px;
+}
+
+.heading p {
+  font-size: 18px;
+}
+
+/*NAV BAR*/
+nav {
+    position: relative;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-size: 14px;
+    padding-bottom: 20px;
+    list-style: none;
+}
+
+nav a {
+    font-weight: 200;
+    font-size: 20px;
+    color: rgb(0, 0, 65);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #EB0000;
+}
+
+.branches {
+    margin: 15px;
+    color: rgb(157, 198, 255);
+    padding-top: 18px;
+}
+
+.branches-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.branches-box {
+    width: 45%;
+    border-radius: 10px;
+    padding: 10px;
+    border: 3px solid white;
+    background: rgb(199, 219, 226);
+}
+
+.branches-box h3 {
+    color:rgb(3, 0, 23);
+    text-align: center;
 }
