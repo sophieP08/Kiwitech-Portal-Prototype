@@ -1,6 +1,6 @@
 body {
     background-color: rgb(199, 236, 237);
-    color: rgb(0, 0, 65);
+    color: #000041;
 }
 
 h1 {
@@ -21,7 +21,7 @@ li {
 }
 
 header {
-  background: rgb(199, 219, 226);
+  background: white;
   text-align: center;
   padding: 0;
 }
